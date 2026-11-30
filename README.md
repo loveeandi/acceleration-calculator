@@ -33,3 +33,15 @@ This makes sense, since every row needs the same amount of work.
 
 Correctness passed at all four sizes, with 0 mismatches across 11,110 rows,
 so the assembly output matches the C output on every row.
+
+## Correctness Check
+### Y = 10
+<img width="341" height="191" alt="output_y10" src="https://github.com/user-attachments/assets/46a567b2-93d4-4bf0-b351-9801e3a506db" />
+### Y = 100
+<img width="341" height="46" alt="output_y100" src="https://github.com/user-attachments/assets/7803def5-babc-4b1f-8b5e-f3b3e1baf729" />
+### Y = 1000
+<img width="341" height="46" alt="output_y1000" src="https://github.com/user-attachments/assets/3c08f980-96f5-4444-852e-8d9a7b8814bd" />
+### Y = 10000
+<img width="341" height="46" alt="output_y10000" src="https://github.com/user-attachments/assets/bf86db30-06a1-407e-89db-3c9ece9acdcd" />
+
+## Video Link
