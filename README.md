@@ -1,4 +1,7 @@
 # acceleration-calculator
+## Collaborators:
+- Naomi Reyes
+- Andrea Bayos
 
 ## Results
 
