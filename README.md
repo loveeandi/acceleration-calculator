@@ -48,3 +48,4 @@ so the assembly output matches the C output on every row.
 <img width="341" height="46" alt="output_y10000" src="https://github.com/user-attachments/assets/bf86db30-06a1-407e-89db-3c9ece9acdcd" />
 
 ## Video Link
+[Link Text](https://youtu.be/ANibG5oaC-k?si=WKLn8GulHx2HBkAC)
