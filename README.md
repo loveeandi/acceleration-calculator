@@ -1,6 +1,6 @@
 # acceleration-calculator
 ## Collaborators:
-- Naomi Reyes
+- Naomi Reyes  | S30D
 - Andrea Bayos | S30B
 
 ## Results
